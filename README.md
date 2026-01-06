@@ -8,7 +8,7 @@ Incluye información de ventas, clientes, productos, categorías y métodos de p
 Los datos muestran las ventas en un negocio retail de Argentina para el año 2024
 
 🔗 Enlace al dataset original:  
-[https://www.kaggle.com/XXXXXXXX](https://www.kaggle.com/datasets/dataregina/datasets-para-proyecto-bi?select=ventas.csv)
+[https://www.kaggle.com/datasets/dataregina/datasets-para-proyecto-bi?select=ventas.csv]
 
 ## 2. Descripción del proyecto 📖
 
